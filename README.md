@@ -6,9 +6,6 @@ A comprehensive Data Structures & Algorithms implementation in C# featuring dyna
 
 [![C#](https://img.shields.io/badge/C%23-.NET%209.0-512BD4?style=flat&logo=csharp&logoColor=white)](https://learn.microsoft.com/dotnet/csharp/)
 [![.NET](https://img.shields.io/badge/.NET-9.0-512BD4?style=flat&logo=dotnet&logoColor=white)](https://dotnet.microsoft.com)
-[![DSA](https://img.shields.io/badge/DSA-Dynamic%20Arrays%20%7C%20Search%20%7C%20Sort-0B7285?style=flat)](#)
-[![Searching](https://img.shields.io/badge/Search-Linear%20O(n)%20%7C%20Binary%20O(log%20n)-2F9E44?style=flat)](#-search-algorithm-implementation)
-[![Sorting](https://img.shields.io/badge/Sorting-5%20Algorithms-1971C2?style=flat)](#-sorting-algorithm-suite)
 [![Performance](https://img.shields.io/badge/Performance-Stopwatch%20Metrics-F59F00?style=flat)](#-performance-analysis-system)
 [![Console UI](https://img.shields.io/badge/Console-Responsive%20UI-343A40?style=flat)](#-application-implementation)
 
